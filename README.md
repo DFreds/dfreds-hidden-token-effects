@@ -35,6 +35,13 @@
     <b>DFreds Hidden Token Effects</b> is a FoundryVTT module that hides effect icons on tokens.
 </p>
 
+## Overview
+
+Hidden Token Effects hides the effect icons on a token from users who do not have
+enough ownership of the effect's actor or item. One setting controls the
+ownership level needed. By default, players see the icons on tokens they own and
+not on other tokens. Overlay effects are always shown.
+
 ## Features
 
 - Automatically hides any effect icons that do not originate from an actor or item
@@ -42,6 +49,8 @@ the user owns
 - Easily configure when icons appear based on the level of
 ownership (limited, observer, owner)
 - Overlay icons always appear
+
+![A player's view, with effect icons hidden on tokens they do not own](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/hidden-token-effects/img/player-view.png)
 
 ## Getting Started
 
