@@ -1,7 +1,7 @@
 {
     "name": "dfreds-hidden-token-effects",
     "version": "1.0.0",
-    "description": "A FoundryVTT module that hides effects on tokens",
+    "description": "A Foundry VTT module that hides effects on tokens based on actor ownership.",
     "private": true,
     "type": "module",
     "scripts": {
