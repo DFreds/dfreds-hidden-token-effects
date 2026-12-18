@@ -1,0 +1,13 @@
+{
+    "HiddenTokenEffects": {
+        "Settings": {
+            "PermissionLevel": {
+                "Name": "Nivel de permiso",
+                "Hint": "Nivel de permiso mínimo requerido para ver los efectos de los tokens.",
+                "Choices": {
+                    "Disabled": "Deshabilitado"
+                }
+            }
+        }
+    }
+}
